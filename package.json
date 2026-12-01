@@ -1,0 +1,19 @@
+{
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^16.4.0",
+    "cypress-mochawesome-reporter": "^5.0.0",
+    "cypress-on-fix": "^1.1.0",
+    "esbuild": "^0.28.2"
+  },
+  "scripts": {
+    "test": "cypress run --headless",
+    "test:open": "cypress open",
+    "test:chrome": "cypress run --browser chrome --headless --reporter-options reportDir=cypress/reports/chrome",
+    "test:firefox": "cypress run --browser firefox --headless --reporter-options reportDir=cypress/reports/firefox",
+    "test:edge": "cypress run --browser edge --headless --reporter-options reportDir=cypress/reports/edge",
+    "test:all-browsers": "npm run test:chrome && npm run test:firefox && npm run test:edge",
+    "test:headed": "cypress run --browser chrome --headed"
+  }
+}

@@ -1,0 +1,39 @@
+# Node.js dependencies
+node_modules/
+
+# Cypress generated artifacts
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+cypress/reports/
+
+# Private test credentials
+# cypress/fixtures/customer.json
+cypress.env.json
+.env
+.env.*
+
+# Allow environment template
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Coverage and temporary files
+coverage/
+.cache/
+tmp/
+
+# Cucumber generated reports
+cucumber-report.json
+cucumber-report.html
+cucumber-messages.ndjson
