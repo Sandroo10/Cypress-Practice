@@ -8,7 +8,7 @@
     "esbuild": "^0.28.2"
   },
   "scripts": {
-    "test": "cypress run --browser chrome --headless",
+    "test": "cypress run --headless",
     "test:open": "cypress open",
     "test:chrome": "cypress run --browser chrome --headless --reporter-options reportDir=cypress/reports/chrome",
     "test:firefox": "cypress run --browser firefox --headless --reporter-options reportDir=cypress/reports/firefox",
