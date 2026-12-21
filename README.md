@@ -313,7 +313,7 @@ The framework uses the following practices:
 
 ## Reporting
 
-The project integrates Cypress Mochawesome Reporter to generate HTML reports automatically after CLI execution.
+The project integrates Cypress Mochawesome Reporter to generate HTML reports automatically after CLI execution. Its `consoleReporter: 'spec'` option also prints individual scenario results and a summary in the terminal during the same run.
 
 Reports contain:
 

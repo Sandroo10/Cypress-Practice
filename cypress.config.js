@@ -34,6 +34,7 @@ module.exports = defineConfig({
     reporter: 'cypress-mochawesome-reporter',
 
     reporterOptions: {
+        consoleReporter: 'spec',
         reportDir: 'cypress/reports',
         reportFilename: 'index',
         reportPageTitle: 'Toolshop Cypress Automation Report',
